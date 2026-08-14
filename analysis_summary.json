@@ -1,0 +1,14 @@
+{
+  "rows": 40434,
+  "period": [
+    "2023-01-02",
+    "2025-12-31"
+  ],
+  "net_sales_eur": 341775805.02855796,
+  "gross_profit_eur": 28364349.60573647,
+  "gross_margin": 0.08299109880925133,
+  "customers": 368,
+  "products": 4480,
+  "return_eur": 15088.12,
+  "return_rate": 4.414430080628864e-05
+}
